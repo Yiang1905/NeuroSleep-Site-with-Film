@@ -49,4 +49,5 @@ $("run").addEventListener("click",run);$("clear").addEventListener("click",()=>$
 sync();run();
 // Share the selected language with Yiang Health and the NeuroSleep main site.
 (function(){const s=document.getElementById("ns-lang-select");const langs=["en","zh-CN","zh-TW","ja","ko","es","fr","de","it","pt","ru","ar","hi","id","vi","th","tr"];const saved=localStorage.getItem("yiang_health_lang");const nav=(navigator.language||"en").toLowerCase();let lang=saved&&langs.includes(saved)?saved:(nav.startsWith("zh")?(nav.includes("tw")||nav.includes("hk")?"zh-TW":"zh-CN"):nav.split("-")[0]);if(!langs.includes(lang))lang="en";s.value=lang;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";s.addEventListener("change",()=>{localStorage.setItem("yiang_health_lang",s.value);document.documentElement.lang=s.value;document.documentElement.dir=s.value==="ar"?"rtl":"ltr";});})();
-</script></body></html>
+</script>  <script src="../analytics.js" defer></script>
+</body></html>
